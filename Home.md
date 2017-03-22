@@ -1,5 +1,5 @@
 # Team and Title Details
-![](Wiki/Tulips.jpg)
+![](wiki/Tulips.jpg)
 ***
 
 # Overview of the gameplay
